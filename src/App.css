@@ -1,0 +1,26 @@
+:root { --primary: #4f46e5; --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+body { background: var(--bg); display: flex; justify-content: center; min-height: 100vh; color: #0f172a; }
+.app-container { width: 100%; max-width: 800px; padding: 2rem 1rem; display: flex; flex-direction: column; }
+.header { text-align: center; margin-bottom: 2rem; }
+.logo { display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--primary); }
+.error-banner { background: #fef2f2; color: #ef4444; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; display: flex; gap: 0.5rem;}
+.upload-zone { border: 2px dashed #cbd5e1; border-radius: 12px; background: var(--card); padding: 4rem; text-align: center; cursor: pointer; }
+.document-bar { background: var(--card); padding: 1rem; border-radius: 12px; border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.doc-info { display: flex; align-items: center; gap: 1rem; }
+.chat-window { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; height: 400px; overflow-y: auto; display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1rem; }
+.chat-message { display: flex; gap: 1rem; max-width: 85%; }
+.chat-message.user { align-self: flex-end; flex-direction: row-reverse; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.user .avatar { background: var(--primary); color: white; }
+.assistant .avatar { background: #e0e7ff; color: var(--primary); }
+.message-content { background: #f1f5f9; padding: 1rem; border-radius: 12px; line-height: 1.5; }
+.user .message-content { background: var(--primary); color: white; }
+.question-form { display: flex; gap: 1rem; }
+.question-form input { flex: 1; padding: 1rem; border-radius: 8px; border: 1px solid var(--border); outline: none; }
+.btn-primary { background: var(--primary); color: white; border: none; padding: 0 1.5rem; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; font-weight: 600;}
+.btn-primary:disabled { opacity: 0.6; }
+.btn-danger { background: transparent; color: #ef4444; border: 1px solid #fecaca; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.empty-chat { margin: auto; color: #64748b; }
+.spinner { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
